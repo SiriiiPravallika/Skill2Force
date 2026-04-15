@@ -7,7 +7,7 @@ import CareerGuidance from './CareerGuidance';
 import MentorUnlock from './MentorUnlock';
 
 const ProtectedRoute = ({ children }) => {
-  const user = localStorage.getItem('s2f_username');
+  const user = localStorage.getItem('currentUser');
   if (!user) {
     return <Navigate to="/" />;
   }
